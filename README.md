@@ -84,3 +84,7 @@ src/
 
 - 面试陪练模块：简历 + JD 解析、逐题追问、STAR 评分、复盘报告、英文面试模式。
 - 可选扩展：Telegram 适配层、更多题型、导出学习报告、自动 TTS 音频。
+
+## License
+
+本项目基于 [MIT License](./LICENSE) 开源。
